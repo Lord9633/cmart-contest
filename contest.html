@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Mart - FIFA World Cup Prediction</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <img src="assets/logo.jpeg" alt="C Mart Logo" class="logo">
+
+    <div class="contest-card">
+
+        <span class="live">● LIVE CONTEST</span>
+
+        <h2>🏆 FIFA World Cup Prediction</h2>
+
+        <p class="description">
+            Fill in your details below and predict the team that will win the FIFA World Cup.
+        </p>
+
+      <form id="predictionForm">
+
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required>
+
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+                required>
+
+            <label for="bill">Bill Number</label>
+            <input
+                type="text"
+                id="bill"
+                placeholder="Enter your bill number"
+                required>
+
+            <label for="team">Who will win the FIFA World Cup?</label>
+
+            <select id="team" required>
+
+                <option value="">-- Select Your Prediction --</option>
+
+                <!-- Replace these with the Round of 16 teams -->
+                <option>Team 1</option>
+                <option>Team 2</option>
+                <option>Team 3</option>
+                <option>Team 4</option>
+                <option>Team 5</option>
+                <option>Team 6</option>
+                <option>Team 7</option>
+                <option>Team 8</option>
+                <option>Team 9</option>
+                <option>Team 10</option>
+                <option>Team 11</option>
+                <option>Team 12</option>
+                <option>Team 13</option>
+                <option>Team 14</option>
+                <option>Team 15</option>
+                <option>Team 16</option>
+
+            </select>
+
+            <div class="rules">
+                <strong>Contest Rules</strong>
+
+                <ul>
+                    <li>One entry per bill.</li>
+                    <li>C Mart reserves the right to verify the winning bill.</li>
+                    <li>C Mart's decision will be final.</li>
+                </ul>
+            </div>
+
+            <button type="submit" class="btn">
+                Submit Prediction
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+<script type="module" src="js/contest.js"></script>
+
+</body>
+</html>

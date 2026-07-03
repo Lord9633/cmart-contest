@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Mart Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <header>
+
+        <h1>C MART ADMIN</h1>
+
+        <button id="logoutBtn">Logout</button>
+
+    </header>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2 id="totalEntries">0</h2>
+            <p>Total Entries</p>
+        </div>
+
+        <div class="card">
+            <h2>🏆</h2>
+            <p>World Cup Prediction</p>
+        </div>
+
+    </div>
+
+    <h2>Participants</h2>
+    <div class="actions">
+
+    <button id="exportBtn">
+        📥 Export to Excel
+    </button>
+
+</div>
+<div class="search-box">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Search by Name, Phone or Bill Number">
+</div>
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Bill No.</th>
+                <th>Prediction</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="participantsTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>
